@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
+
+# Ignore user files and reports
+downloads/
+quarantine/
+reports/

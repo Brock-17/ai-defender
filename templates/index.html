@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Cyberattack Defender</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    <!-- Floating Data Nodes Background -->
+    <div class="data-particles" id="dataParticles"></div>
+    
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <i class="fa-solid fa-shield-virus shield-icon"></i>
+                <h1 class="glitch" data-text="AI ENDPOINT DEFENDER">AI ENDPOINT DEFENDER</h1>
+            </div>
+            <p class="subtitle">Next-Generation Zero-Day Threat Analysis</p>
+        </header>
+
+        <main class="frames-wrapper">
+            <!-- Frame 1: Upload Section -->
+            <div class="frame active-frame" id="uploadFrame">
+                <div class="upload-section">
+                    <div class="cyber-box floating-box">
+                        <div class="box-corners">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                        
+                        <h2><i class="fa-solid fa-file-shield"></i> File Sandbox Scanner</h2>
+                        <p>Upload a suspicious code file for deep AI analysis and neutralization.</p>
+                        
+                        <form id="uploadForm" class="upload-form">
+                            <div class="file-input-wrapper">
+                                <input type="file" id="fileInput" name="file" accept=".py,.js,.html,.txt,.sh,.bat,.ps1" required>
+                                <div class="drop-zone" id="dropZone">
+                                    <div class="scanner-laser"></div>
+                                    <i class="fa-solid fa-cloud-arrow-up cloud-icon"></i>
+                                    <span class="drop-text">Drag & Drop file here or <span class="highlight">Browse</span></span>
+                                    <span id="fileName" class="file-name"></span>
+                                </div>
+                            </div>
+                            <button type="submit" class="cyber-btn" id="analyzeBtn">
+                                <span class="btn-text">INITIATE SCAN</span>
+                                <i class="fa-solid fa-radar fa-spin scanner-icon" style="display: none;"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Frame 2: Results Section -->
+            <div class="frame" id="resultsFrame">
+                <div class="results-section" id="resultsSection">
+                    <div class="cyber-box results-box floating-box-delayed">
+                        <div class="box-corners">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                        
+                        <div class="status-header" id="statusHeader">
+                            <i id="statusIcon" class="fa-solid fa-circle-check"></i>
+                            <h2 id="statusTitle">THREAT NEUTRALIZED</h2>
+                        </div>
+
+                        <div class="threat-type-container" id="threatTypeContainer" style="display: none;">
+                            <span class="cyber-badge" id="threatTypeBadge">TYPE: Unknown</span>
+                        </div>
+
+                        <div class="report-content">
+                            <h3><i class="fa-solid fa-clipboard-list"></i> Incident Report</h3>
+                            <p id="reportText" class="report-text"></p>
+                        </div>
+
+                        <div class="code-comparison" id="codeComparison" style="display: none;">
+                            <div class="code-panel malicious-panel">
+                                <div class="panel-header">
+                                    <i class="fa-solid fa-bug"></i> Original Malicious Code
+                                </div>
+                                <pre><code id="originalCode"></code></pre>
+                            </div>
+                            <div class="code-panel safe-panel">
+                                <div class="panel-header">
+                                    <i class="fa-solid fa-shield-halved"></i> Rewritten Safe Code
+                                </div>
+                                <pre><code id="rewrittenCode"></code></pre>
+                            </div>
+                        </div>
+                        
+                        <button class="cyber-btn action-btn reset-btn" id="resetBtn">
+                            <span class="btn-text">SCAN ANOTHER FILE</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <div class="loading-overlay" id="loadingOverlay">
+            <div class="cyber-loader">
+                <div class="spinner"></div>
+                <p class="loading-text">ISOLATING FILE & RUNNING NEURAL ANALYSIS...</p>
+                <div class="progress-bar-container">
+                    <div class="progress-bar"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
